@@ -1,13 +1,8 @@
-.venv/
-__pycache__/
-*.pyc
+# Keep raw sentence contexts and local annotation exports out of the public repository
+*_private.csv
+cleaned_corpus*.csv
+exclusions.csv
+*.parquet
 .env
-config.yaml
-.cache/
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
-results/*
-!results/.gitkeep
+__pycache__/
 .ipynb_checkpoints/
