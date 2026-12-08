@@ -1,0 +1,50 @@
+﻿lemma,language,pos,candidate_status,selection_note,in_cleaned_corpus,verification_status
+vol,FR,NOUN,UNVERIFIED_CANDIDATE,highly polysemous candidate; verify TLFi homonym/sense treatment,True,not_yet_checked_in_dictionary
+glace,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for physical object, frozen water, mirror, dessert uses",True,not_yet_checked_in_dictionary
+carte,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for map, card, menu and other uses",True,not_yet_checked_in_dictionary
+avocat,FR,NOUN,UNVERIFIED_CANDIDATE,candidate for profession and fruit; check homonymy/polysemy treatment,True,not_yet_checked_in_dictionary
+batterie,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for musical, technical and military uses",True,not_yet_checked_in_dictionary
+bureau,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for furniture, office, institution and administrative uses",True,not_yet_checked_in_dictionary
+chaîne,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for physical chain, sequence, channel and network uses",True,not_yet_checked_in_dictionary
+champ,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for field, domain and technical uses",True,not_yet_checked_in_dictionary
+clé,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for key, solution and technical uses",True,not_yet_checked_in_dictionary
+colonne,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for physical, architectural and tabular uses",True,not_yet_checked_in_dictionary
+courant,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for current, flow and electrical uses",True,not_yet_checked_in_dictionary
+droit,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for law, right and straightness-related uses; POS must be controlled",True,not_yet_checked_in_dictionary
+échelle,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for ladder, scale and level uses",True,not_yet_checked_in_dictionary
+feuille,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for leaf, sheet and document uses",True,not_yet_checked_in_dictionary
+genre,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for kind, grammatical gender and social uses",True,not_yet_checked_in_dictionary
+grève,FR,NOUN,UNVERIFIED_CANDIDATE,candidate for strike and geographical uses; check homonymy,True,not_yet_checked_in_dictionary
+langue,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for organ, language and related uses",True,not_yet_checked_in_dictionary
+lettre,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for letter, character and literary use",True,not_yet_checked_in_dictionary
+livre,FR,NOUN,UNVERIFIED_CANDIDATE,candidate for book and unit-of-weight homonymy; verify headword split,True,not_yet_checked_in_dictionary
+marche,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for walking, step, market and operation uses",True,not_yet_checked_in_dictionary
+membre,FR,NOUN,UNVERIFIED_CANDIDATE,candidate for body part and organisational member,True,not_yet_checked_in_dictionary
+mouvement,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for motion, social movement and musical uses",True,not_yet_checked_in_dictionary
+pièce,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for room, object, document, play and part uses",True,not_yet_checked_in_dictionary
+réseau,FR,NOUN,UNVERIFIED_CANDIDATE,"candidate for net, network and technical uses",True,not_yet_checked_in_dictionary
+Bank,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for financial institution and bench; verify homonymy,True,not_yet_checked_in_dictionary
+Schloss,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for lock and palace/castle; verify homonymy,True,not_yet_checked_in_dictionary
+Zug,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for train, movement, draft and sequence uses",True,not_yet_checked_in_dictionary
+Band,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for volume, ribbon/band and music group; verify homonymy",True,not_yet_checked_in_dictionary
+Absatz,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for paragraph, heel, sales and deduction uses",True,not_yet_checked_in_dictionary
+Aufnahme,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for recording, admission, reception and photograph",True,not_yet_checked_in_dictionary
+Blatt,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for leaf, sheet, newspaper and playing card",True,not_yet_checked_in_dictionary
+Decke,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for ceiling, blanket and cover",True,not_yet_checked_in_dictionary
+Flügel,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for wing, grand piano and building wing",True,not_yet_checked_in_dictionary
+Gang,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for corridor, course, gear and manner of walking",True,not_yet_checked_in_dictionary
+Gericht,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for court and dish; verify homonymy,True,not_yet_checked_in_dictionary
+Hahn,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for tap/faucet and rooster; verify homonymy,True,not_yet_checked_in_dictionary
+Kiefer,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for jaw and pine; verify homonymy,True,not_yet_checked_in_dictionary
+Leiter,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for ladder and leader; verify homonymy,True,not_yet_checked_in_dictionary
+Mutter,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for mother and nut; verify homonymy,True,not_yet_checked_in_dictionary
+Schalter,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for switch and service counter,True,not_yet_checked_in_dictionary
+Satz,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for sentence, set, rate and movement in music/sport",True,not_yet_checked_in_dictionary
+Stelle,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for place, position, passage and job",True,not_yet_checked_in_dictionary
+Strom,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for current, electricity and stream",True,not_yet_checked_in_dictionary
+Ton,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for sound, tone, clay and manner",True,not_yet_checked_in_dictionary
+Tor,DE,NOUN,UNVERIFIED_CANDIDATE,candidate for gate/goal and fool; verify homonymy,True,not_yet_checked_in_dictionary
+Werk,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for work, factory and literary/technical creation",True,not_yet_checked_in_dictionary
+Welle,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for wave, shaft and broadcast wave",True,not_yet_checked_in_dictionary
+Zelle,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for biological cell, prison cell and small room",True,not_yet_checked_in_dictionary
+Zweig,DE,NOUN,UNVERIFIED_CANDIDATE,"candidate for branch, division and field of study",True,not_yet_checked_in_dictionary

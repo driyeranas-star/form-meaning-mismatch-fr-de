@@ -1,0 +1,43 @@
+{
+  "project": "Automatic Detection of Form–Meaning Mismatches in French and German Dictionaries",
+  "corpora": {
+    "de": "deu_news_2024_1M",
+    "fr": "fra_news_2024_1M"
+  },
+  "working_dataset": {
+    "n_contexts": 9310,
+    "contexts_by_language": {
+      "fr": 4736,
+      "de": 4574
+    },
+    "unique_lemmas_by_language": {
+      "de": 25,
+      "fr": 24
+    },
+    "unique_occurrence_ids": 9310,
+    "duplicate_occurrence_ids": 0,
+    "empty_contexts": 0,
+    "pos_counts": {
+      "NOUN": 9007,
+      "PROPN": 303
+    }
+  },
+  "candidate_inventory": {
+    "french_rows": 25,
+    "french_unique": 24,
+    "duplicate_french_lemma": "vol"
+  },
+  "manual_review": {
+    "proper_noun_occurrences": 303,
+    "proper_names_automatically_excluded": 0,
+    "semantic_annotations_completed": 0,
+    "dictionary_sense_inventories_verified": 0
+  },
+  "limitations": [
+    "Word lists are token frequency lists, not concordances.",
+    "Word list frequencies are not lemmatized frequencies.",
+    "Sentence contexts are not included in public package.",
+    "One French lemma is still needed for a balanced 25/25 sample.",
+    "No semantic mismatch claims are made yet."
+  ]
+}

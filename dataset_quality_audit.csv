@@ -1,0 +1,16 @@
+﻿metric,value,interpretation
+Total contexts,9310,Observed
+German contexts,4574,Observed
+French contexts,4736,Observed
+German lemmas,25,Observed
+French lemmas,24,Observed
+Unique occurrence IDs,9310,Observed
+Duplicate occurrence IDs,0,Observed
+Empty contexts,0,Observed
+NOUN occurrences,9007,Observed
+PROPN occurrences requiring manual review,303,"Flagged, not automatically excluded"
+Missing document dates,4441,Observed
+Missing source URLs,4441,Observed
+French candidate rows in original inventory,25,Observed
+Unique French candidates after deduplication,24,Observed
+Duplicate French candidate entries,1,Observed: duplicate lemma 'vol'
