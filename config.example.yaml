@@ -1,0 +1,26 @@
+project:
+  name: "form-meaning-mismatch-fr-de"
+  random_seed: 42
+
+models:
+  multilingual: "xlm-roberta-base"
+  # Suggested alternatives to evaluate separately:
+  french: "camembert-base"
+  german: "deepset/gbert-base"
+
+sampling:
+  minimum_occurrences: 100
+  preferred_occurrences: 300
+  max_occurrences_per_lemma: 1000
+
+clustering:
+  min_cluster_size: 10
+  min_samples: 5
+  metric: "euclidean"
+  umap_neighbors: 15
+  umap_components: 10
+  umap_min_dist: 0.0
+
+validation:
+  # Corpus clusters must be reviewed before being interpreted as senses.
+  require_manual_validation: true

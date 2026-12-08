@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it."
+title: "Automatic Detection of Form-Meaning Mismatches in French and German Dictionaries"
+type: software
+authors:
+  - family-names: Driyer
+    given-names: Anas
+version: 0.1.0
+date-released: 2026-12-08
+abstract: "A reproducible pipeline for investigating potential gaps between dictionary sense inventories and corpus-attested semantic patterns in French and German."
